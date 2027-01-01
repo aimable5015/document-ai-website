@@ -4,13 +4,14 @@ Files
 - index.html: application home page
 - privacy.html: privacy policy
 - terms.html: terms of service
+- contact.html: contact details and common questions
 - styles.css: shared design
 - favicon.ico: app icon
 
 FREE HOSTING WITH GITHUB PAGES
 1. Sign in to https://github.com/ or create a free account.
 2. Create a NEW PUBLIC repository. A simple name is document-ai-website.
-3. Upload all five website files from this folder to the repository root.
+3. Upload all the website files from this folder to the repository root.
 4. Open the repository's Settings > Pages.
 5. Under Build and deployment, choose Deploy from a branch.
 6. Select the main branch and /(root), then Save.

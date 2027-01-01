@@ -4,3 +4,8 @@
 .contact-options{display:grid;gap:10px;margin-top:18px}.contact-option{display:flex;flex-direction:column;gap:2px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#ffffff08;color:var(--text);transition:border-color .2s,background .2s}.contact-option:hover{border-color:var(--accent);background:#7778ff16}.contact-option strong{font-size:14px}.contact-option span{font-size:13px;color:var(--muted)}
 
 .contact-email-fallback{display:inline-block;margin:0 0 4px 4px;font-size:12px;color:var(--muted);text-decoration:underline}.contact-email-fallback:hover{color:#fff}
+
+.contactpage{align-items:start;padding-bottom:75px}.contactpage h2{margin-top:0}
+.faq{border:1px solid var(--line);border-radius:12px;padding:13px 16px;margin-bottom:10px;background:#ffffff08}.faq summary{cursor:pointer;font-weight:650}.faq p{color:var(--muted);margin:10px 0 0}
+a:focus-visible,summary:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
+@media(max-width:560px){.topbar{height:auto;padding:14px 0;flex-direction:column;gap:10px}}
