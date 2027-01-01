@@ -5,7 +5,6 @@
 
 .contact-email-fallback{display:inline-block;margin:0 0 4px 4px;font-size:12px;color:var(--muted);text-decoration:underline}.contact-email-fallback:hover{color:#fff}
 
-.contactpage{align-items:start;padding-bottom:75px}.contactpage h2{margin-top:0}
-.faq{border:1px solid var(--line);border-radius:12px;padding:13px 16px;margin-bottom:10px;background:#ffffff08}.faq summary{cursor:pointer;font-weight:650}.faq p{color:var(--muted);margin:10px 0 0}
-a:focus-visible,summary:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
+.contactpage{max-width:640px;padding-bottom:75px}.contactpage h2{margin-top:0}
+a:focus-visible{outline:2px solid var(--accent2);outline-offset:3px}
 @media(max-width:560px){.topbar{height:auto;padding:14px 0;flex-direction:column;gap:10px}}

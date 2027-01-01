@@ -4,7 +4,7 @@ Files
 - index.html: application home page
 - privacy.html: privacy policy
 - terms.html: terms of service
-- contact.html: contact details and common questions
+- contact.html: contact details
 - styles.css: shared design
 - favicon.ico: app icon
 
