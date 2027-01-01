@@ -26,6 +26,6 @@ IMPORTANT DOMAIN NOTE
 A free GitHub Pages address is a github.io subdomain. Google may require you to verify a domain you own in Google Search Console for the OAuth authorized-domain requirement. If Google will not accept the github.io subdomain, you will need a domain you control; GitHub Pages hosting can still remain free while you connect that domain.
 
 BEFORE PUBLISHING
-- Public contact: WhatsApp and phone +250 792 977 738. The website contact links open WhatsApp.
+- Public contact options: email aimable5015@gmail.com, WhatsApp +250 792 977 738, and phone call +250 792 977 738. The Contact links take visitors to the choices; visitors select their preferred method.
 - Read the privacy policy and terms carefully. They were drafted from the supplied Document AI 1.5.0 source files and should be reviewed for legal accuracy before public release.
 - If the app's data handling, Google permissions, or features change, update the policy and terms to match.
